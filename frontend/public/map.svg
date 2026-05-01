@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500">
+  <rect width="1000" height="500" fill="none" />
+  <g fill="#333" stroke="#555" stroke-width="0.5">
+    <!-- North America -->
+    <path d="M100,100 L250,100 L300,200 L200,300 L100,250 Z" />
+    <path d="M150,50 L200,40 L220,60 L180,80 Z" />
+    <!-- South America -->
+    <path d="M250,320 L350,320 L300,480 L250,450 Z" />
+    <!-- Europe -->
+    <path d="M450,100 L550,100 L580,180 L480,180 Z" />
+    <!-- Africa -->
+    <path d="M480,200 L600,200 L650,300 L550,450 L450,350 Z" />
+    <!-- Asia -->
+    <path d="M580,80 L900,80 L950,300 L700,350 L620,180 Z" />
+    <!-- Oceania -->
+    <path d="M800,380 L920,380 L900,480 L820,460 Z" />
+    <!-- Greenland -->
+    <path d="M350,20 L450,20 L420,80 L350,70 Z" />
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+# This project uses a split backend/frontend architecture.
+# Backend requirements are located in backend/requirements.txt
+
+-r backend/requirements.txt
